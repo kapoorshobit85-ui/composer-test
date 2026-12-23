@@ -1,0 +1,6 @@
+{
+    "name": "dell/composer-test",
+    "require": {
+        "vlucas/phpdotenv": "^5.8"
+    }
+}
